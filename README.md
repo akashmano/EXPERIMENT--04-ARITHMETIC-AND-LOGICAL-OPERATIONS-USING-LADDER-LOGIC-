@@ -1,8 +1,7 @@
 # EXPERIMENT--04-ARITHMETIC-AND-LOGICAL-OPERATIONS-USING-LADDER-LOGIC
-#  NAME: NIKSHITHA G
-# REGISTER NUMBER: 212223110031
-# DEPARTMENT: CSE(IOT)
-# DATE: 24/08/2026
+#  NAME: AKASH M
+# REGISTER NUMBER: 212223240003
+
 ## Aim:
 To understand and implement various arithmetic and logical operations in Programmable Logic Controller (PLC) ladder logic.
 
